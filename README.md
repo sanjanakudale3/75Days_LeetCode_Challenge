@@ -92,6 +92,7 @@
 | [0066-plus-one](https://github.com/sanjanakudale3/75Days_LeetCode_Challenge/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/sanjanakudale3/75Days_LeetCode_Challenge/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/sanjanakudale3/75Days_LeetCode_Challenge/tree/master/0202-happy-number) |
+| [0231-power-of-two](https://github.com/sanjanakudale3/75Days_LeetCode_Challenge/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/sanjanakudale3/75Days_LeetCode_Challenge/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/sanjanakudale3/75Days_LeetCode_Challenge/tree/master/0509-fibonacci-number) |
 ## Hash Table
@@ -132,6 +133,7 @@
 |  |
 | ------- |
 | [0136-single-number](https://github.com/sanjanakudale3/75Days_LeetCode_Challenge/tree/master/0136-single-number) |
+| [0231-power-of-two](https://github.com/sanjanakudale3/75Days_LeetCode_Challenge/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/sanjanakudale3/75Days_LeetCode_Challenge/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/sanjanakudale3/75Days_LeetCode_Challenge/tree/master/0287-find-the-duplicate-number) |
 ## Sorting
@@ -264,6 +266,7 @@
 | [0002-add-two-numbers](https://github.com/sanjanakudale3/75Days_LeetCode_Challenge/tree/master/0002-add-two-numbers) |
 | [0203-remove-linked-list-elements](https://github.com/sanjanakudale3/75Days_LeetCode_Challenge/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/sanjanakudale3/75Days_LeetCode_Challenge/tree/master/0206-reverse-linked-list) |
+| [0231-power-of-two](https://github.com/sanjanakudale3/75Days_LeetCode_Challenge/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/sanjanakudale3/75Days_LeetCode_Challenge/tree/master/0234-palindrome-linked-list) |
 | [0509-fibonacci-number](https://github.com/sanjanakudale3/75Days_LeetCode_Challenge/tree/master/0509-fibonacci-number) |
 ## Sweep Line

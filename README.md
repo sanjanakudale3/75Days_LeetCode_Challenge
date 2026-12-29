@@ -120,6 +120,7 @@
 | [0904-fruit-into-baskets](https://github.com/sanjanakudale3/75Days_LeetCode_Challenge/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/sanjanakudale3/75Days_LeetCode_Challenge/tree/master/0930-binary-subarrays-with-sum) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/sanjanakudale3/75Days_LeetCode_Challenge/tree/master/0974-subarray-sums-divisible-by-k) |
+| [1189-maximum-number-of-balloons](https://github.com/sanjanakudale3/75Days_LeetCode_Challenge/tree/master/1189-maximum-number-of-balloons) |
 ## Binary Search
 |  |
 | ------- |
@@ -167,6 +168,7 @@
 | ------- |
 | [0169-majority-element](https://github.com/sanjanakudale3/75Days_LeetCode_Challenge/tree/master/0169-majority-element) |
 | [0387-first-unique-character-in-a-string](https://github.com/sanjanakudale3/75Days_LeetCode_Challenge/tree/master/0387-first-unique-character-in-a-string) |
+| [1189-maximum-number-of-balloons](https://github.com/sanjanakudale3/75Days_LeetCode_Challenge/tree/master/1189-maximum-number-of-balloons) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -218,6 +220,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/sanjanakudale3/75Days_LeetCode_Challenge/tree/master/0387-first-unique-character-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/sanjanakudale3/75Days_LeetCode_Challenge/tree/master/0424-longest-repeating-character-replacement) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/sanjanakudale3/75Days_LeetCode_Challenge/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1189-maximum-number-of-balloons](https://github.com/sanjanakudale3/75Days_LeetCode_Challenge/tree/master/1189-maximum-number-of-balloons) |
 ## Pigeonhole Principle
 |  |
 | ------- |
